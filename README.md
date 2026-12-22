@@ -1,31 +1,30 @@
 # Community & Student Affairs (CSA) Standard Operating Procedures
 
-A home for how CSA does its recurring work. Staff can search procedures, review drafts, and start new guidance.
-
-> **Status: placeholder.** The procedures here are being updated with the CSA teams. Until that work is finished, treat what's here as a working draft, not approved guidance.
+How the nine CSA departments of Grand Rapids Public Schools do their work.
 
 **Live site:** https://melatkins2-ops.github.io/csa-operating-process-library/
 
+> **Status:** nothing here is approved yet. The main list has three priority procedures for each department. Everything else is in the "In review" section.
+
 ## What's here
 
-- `index.html`: the front door (search, browse, review drafts, start new guidance)
-- `sop-library.html`: all procedures, filterable by status and department
-- `sop.html`: a single procedure
-- `sop-builder.html`: start or draft new guidance
-- `draft-data.js`: the procedure records, including status (Approved, Source-derived draft, Identified only)
-- `images/`: GRPS logo and page photography
+- `index.html`: the whole site
+- `assets/procedures.js`: the procedures
+- `assets/word.js`: builds the Word downloads (`docx-lib.js` and `jszip.min.js` are the libraries it uses)
+- `sop.html`, `sop-library.html`, `sop-builder.html`: old addresses that send people to the new site
 
-## Good to know
+## Updating a procedure
 
-- Status matters: a *source-derived draft* is written but not yet validated, and is not approved guidance.
-- To add or update a procedure, edit its record in `draft-data.js`.
+Edit its entry in `assets/procedures.js`.
 
-## Updating the site
+- Each step is one line: `who | what to do | when`.
+- Remove `review: 1` and add the procedure to `GOAL` to move it to the main list.
+- Add `approved: 1` when it is approved.
 
-Edit the files on a branch and open a pull request. GitHub Pages publishes `main` automatically, usually within a minute or two of a merge.
+This site is public. Do not add scholar or family information, staff names, or links to private files.
 
-## Automated site check
+## Publishing
 
-Every pull request and every push to `main` runs **Site check** (`.github/workflows/site-check.yml`). It opens the site in a headless browser at desktop (1366px) and phone (390px) widths and fails if the page throws a JavaScript error, a local file or image is missing, or the page scrolls sideways. See the Actions tab for results.
+Make changes on a branch and open a pull request. GitHub Pages publishes `main` a minute or two after a merge. Every pull request runs **Site check**, which looks for errors, missing files and sideways scrolling.
 
 Maintained by GRPS Community & Student Affairs.
