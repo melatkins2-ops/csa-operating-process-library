@@ -1649,7 +1649,7 @@ TS|Hold the meeting in person. Collect a sign-in sheet that shows parents attend
 TS|Review the School-Parent Compact and the Parent and Family Engagement Policy.
 TS|Take minutes that cover the agenda, the compact and the policy.
 TS|Collect evaluations from parents.
-TS|Upload all seven items to the school’s Title I folder by the due date.
+TS|Upload all seven items on the checklist to the school’s Title I folder by October 31.
 PO|Check each folder and follow up on anything missing.`,
   dr: 1,
   must: {"intro":"Federal law (ESSA Section 1116) requires the meeting to explain the school’s part in Title I, the program’s requirements and the right of parents to be involved. Cover each area below.","groups":[["Title I overview",["What Title I is, its purpose and its goals","Who receives services: schoolwide or targeted assistance","Michigan’s accountability system"]],["Title I at this school",["What Title I pays for this year","Title I parent funds and how families want them used","How Title I supports the School Improvement Plan","Curriculum, tests and expected proficiency levels","The school report card and how to get a copy","School improvement status and supports"]],["Parent rights and engagement",["The right of parents to be involved and ways to take part","The Parent and Family Engagement Plan","The School-Parent Compact","Staff qualifications and the right of parents to know them","Notices families will receive this year","Time for questions"]]]}
