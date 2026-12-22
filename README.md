@@ -4,7 +4,7 @@ How the nine CSA departments of Grand Rapids Public Schools do their work.
 
 **Live site:** https://melatkins2-ops.github.io/csa-operating-process-library/
 
-> **Status:** nothing here is approved yet. The main list has three priority procedures for each department. Everything else is in the "In review" section.
+> **Status:** the main list has three priority procedures for each department, plus the LOOP cancellation procedure, which is confirmed for LOOP only. The rest are not approved yet. Everything else is in the "In review" section.
 
 ## What's here
 
@@ -18,7 +18,7 @@ How the nine CSA departments of Grand Rapids Public Schools do their work.
 Edit its entry in `assets/procedures.js`.
 
 - Each step is one line: `who | what to do | when`.
-- Remove `review: 1` and add the procedure to `GOAL` to move it to the main list.
+- Replace `review: 1` with `main: 1` to move it to its department's main list.
 - Add `approved: 1` when it is approved.
 
 This site is public. Do not add scholar or family information, staff names, or links to private files.
