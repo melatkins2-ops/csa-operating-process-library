@@ -1,5 +1,5 @@
 // CSA procedures. Each step is: who | what to do | when (optional).
-// review: 1 puts a procedure in the "In review" section. Remove it to move the procedure to the main list.
+// review: 1 puts a procedure in the "In review" section. Replace it with main: 1 to add the procedure to its department's main list.
 // approved: 1 marks it Approved.
 const ROLES = {
  "PO": "Program Office",
@@ -1524,20 +1524,23 @@ OE|Make program purchases through this office. Label and inventory equipment as 
   id: "OE-4",
   d: "Extended Learning",
   k: "Standard operating procedure",
-  t: "Cancel afternoon and evening programs",
-  why: "When weather turns, every scholar gets home safely and every site is accounted for.",
-  s: `SU|Decide whether to cancel, before noon if possible. Only the Superintendent can cancel after-school activities.
-OE|Contact Communications to notify families.
-OE|Call building principals or secretaries at each site and each site coordinator.
+  t: "Cancel LOOP for bad weather",
+  why: "When weather turns, every LOOP scholar gets home safely and every site is accounted for.",
+  s: `SU|Decide whether to cancel after-school activities, before noon if possible. Only the Superintendent can cancel them. If GRPS is closed for weather, there is no LOOP that day.
+OE|Contact Communications to notify LOOP families.
+FAM|Check local radio and TV for closing announcements.
+OE|Call the principal or secretary at each LOOP site and each LOOP site coordinator.
 VN|Follow your agency’s protocol and notify your own site staff.
-SC|Call families.
+SC|Call LOOP families.
 SC|See that bus riders, walkers and scholars picked up by family have all left the building.
 SC|Tell the main office, principal or security about any scholar still there. Never leave scholars unsupervised.
 SC|Call Extended Learning for final clearance when every scholar has gone.
 OE|Log each site’s clearance. Then report to Public Safety and the Executive Director of CSA.`,
   safe: 1,
   dr: 1,
-  review: 1
+  main: 1,
+  conf: "Confirmed for LOOP",
+  note: "This procedure covers LOOP only. It does not cover other Extended Day programs."
 },
 {
   id: "FC-1",
