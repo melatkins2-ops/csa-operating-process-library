@@ -272,7 +272,7 @@ PO|Evaluate Title I programs each year: continue, change or end them.|yr`,
   k: "Written process",
   t: "Give schools and families a voice in Title I decisions",
   why: "How each Title I building gathers input, including from parents, and uses it to design its Title I program.",
-  s: `TS|Hold the annual Title I meeting for families. Explain the program and ask for input.|fa
+  s: `TS|Hold the annual Title I meeting for families by October 15. Explain the program and ask for input.|fa
 TS|Gather feedback on the school-parent compact at Title nights.
 TS|Use that feedback to update the compact and family engagement plan.
 TS|Save agendas, sign-in sheets and notes in the shared written processes folder.`,
@@ -1642,7 +1642,7 @@ FE|Send it on for approval or explain why it is declined or redirected.`,
   k: "Standard operating procedure",
   t: "Hold the Title I Annual Meeting",
   why: "Parents learn about their school’s Title I program and their rights, and the school can show that the meeting happened.",
-  s: `TS|Choose a date and time that work for parents. It can be the same evening as Open House, depending on the agenda.
+  s: `TS|Choose a date and time that work for parents. The meeting must happen by October 15 each year. It can be the same evening as Open House, depending on the agenda.
 TS|Prepare a flyer with the place, date, time and agenda items. Post it at least 72 hours ahead.
 TS|Use the district agenda and presentation template. Cover every area listed under “What the meeting must cover.”
 TS|Hold the meeting in person. Collect a sign-in sheet that shows parents attended.
