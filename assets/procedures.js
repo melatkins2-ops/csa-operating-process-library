@@ -1255,14 +1255,14 @@ SCP|Hold the required orientation. Scholars start on their assigned date.`,
   d: "Counseling",
   k: "Written process",
   t: "Refer a scholar for counseling support",
-  why: "A scholar who needs a counselor reaches one, and a scholar who needs more is not passed around.",
-  s: `SS2|Check for an emergency or safety concern first. If there is one, follow that procedure now.
-SS2|Describe the concern and the support you hope for.
-SS2+CO|Review what the school has already tried and what supports are in place.
-CO|Confirm that the need fits the school counselor’s role.
-CO|If the scholar needs specialized care, connect them to Behavioral Health directly.
-CO|Confirm who has the next step and tell the person who asked.`,
-  dr: 1
+  why: "A scholar who needs a counselor gets to one, and someone always knows who is helping.",
+  s: `ANY|Find the scholar’s main need in the guide and contact that person or team.
+ANY|Share what you have seen, when it started and what has been tried. Share facts, not a diagnosis.
+CO|If the need is yours, meet with the scholar and agree on a plan. If it is not, introduce the scholar to the right team.
+CO|Tell the person who asked who is helping. Share only what they need to know.
+CO|Check back with the scholar to make sure the support is working.`,
+  dr: 1,
+  must: {"h":"Who can help","intro":"Match the scholar’s main need to the right help.","groups":[["Get help right away",["Immediate danger: call 911","Suicide or self-harm: stay with the scholar and follow BH-1","Threat of violence: follow BH-4"]],["See the school counselor",["Classes, credits and schedules","Graduation and plans after high school","Short-term personal or social concerns"]],["Connect to another team",["Ongoing mental health support: Behavioral Health","Behavior support in school: SEL and MTSS","Disability or 504: Special Education"]]]}
 },
 {
   id: "CO-4",
@@ -1652,7 +1652,7 @@ TS|Collect evaluations from parents.
 TS|Upload all seven items on the checklist to the school’s Title I folder by October 31.
 PO|Check each folder and follow up on anything missing.`,
   dr: 1,
-  must: {"intro":"Federal law (ESSA Section 1116) requires the meeting to explain the school’s part in Title I, the program’s requirements and the right of parents to be involved. Cover each area below.","groups":[["Title I overview",["What Title I is, its purpose and its goals","Who receives services: schoolwide or targeted assistance","Michigan’s accountability system"]],["Title I at this school",["What Title I pays for this year","Title I parent funds and how families want them used","How Title I supports the School Improvement Plan","Curriculum, tests and expected proficiency levels","The school report card and how to get a copy","School improvement status and supports"]],["Parent rights and engagement",["The right of parents to be involved and ways to take part","The Parent and Family Engagement Plan","The School-Parent Compact","Staff qualifications and the right of parents to know them","Notices families will receive this year","Time for questions"]]]}
+  must: {"h":"What the meeting must cover","intro":"Federal law (ESSA Section 1116) requires the meeting to explain the school’s part in Title I, the program’s requirements and the right of parents to be involved. Cover each area below.","groups":[["Title I overview",["What Title I is, its purpose and its goals","Who receives services: schoolwide or targeted assistance","Michigan’s accountability system"]],["Title I at this school",["What Title I pays for this year","Title I parent funds and how families want them used","How Title I supports the School Improvement Plan","Curriculum, tests and expected proficiency levels","The school report card and how to get a copy","School improvement status and supports"]],["Parent rights and engagement",["The right of parents to be involved and ways to take part","The Parent and Family Engagement Plan","The School-Parent Compact","Staff qualifications and the right of parents to know them","Notices families will receive this year","Time for questions"]]]}
 },
 {
   id: "SF-2",
