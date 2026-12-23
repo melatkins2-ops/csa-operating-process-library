@@ -1453,21 +1453,6 @@ CO|Take part in 8th grade promotion.|sp`,
   review: 1
 },
 {
-  id: "CO-15",
-  d: "Counseling",
-  k: "Written process",
-  t: "Decide which team should help a scholar",
-  why: "One team takes the lead, and the scholar and family are not sent from office to office.",
-  s: `CO|Check for an emergency or safety concern first. If there is one, follow that procedure now.
-CO|Ask what is happening and what a good outcome would look like.
-CO|Listen to the scholar and family and review supports already in place.
-CO|Name the main need that is getting in the way at school.
-CO|Choose the best lead: Counseling, Behavioral Health, attendance, SEL and MTSS, or family support. Special Education owns the 504 process.
-CO|Confirm that the team accepts and tell the family who has the next step.`,
-  dr: 1,
-  review: 1
-},
-{
   id: "OE-1",
   d: "Extended Learning",
   k: "Written process",
